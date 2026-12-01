@@ -410,28 +410,7 @@ Most of the implementation for custom familiar skins was first made by @zerp for
 
 #### Packing Familiar Skin Textures
 
-Use MelSkin's [build_pkg.py](https://github.com/adi1998/MelSkin/blob/main/build_pkg.py) and [pkg_builder.py](https://github.com/adi1998/MelSkin/blob/main/pkg_builder.py), based on the [CG3H toolkit](https://github.com/Enderclem0/CG3H) to package your familiar skins (this avoids some texture flickering that you can get if packing normally through deppth2).
-
-Create the two script files in your mod repo's root directory, then create the `data` output directry and place your texture PNGs in a `textures` folder, for example `textures\FamiliarCostume_FrogDisco_Color.png`:
-
-```text
-.
-|-- build_pkg.py
-|-- pkg_builder.py
-|-- data/
-|-- textures/
-|   `-- FamiliarCostume_FrogDisco_Color.png
-```
-
-Then install the required dependencies and run the script through:
-
-```powershell
-python -m pip install pillow lz4 etcpak
-python .\build_pkg.py -s .\textures -t .\data\AuthorName-ModName-FamiliarSkins
-```
-
-Keep the package with your icons separate from the familiar skin textures.
-The familiar skin texture package does not need a `.pkg_manifest` file.
+Follow [3D Model Textures](https://sgg-modding.github.io/Hades2ModWiki/docs/creating-mods/texture-packages/3d-model-textures) on the Hades II Modding Wiki to build the `.pkg` for your familiar's skin textures.
 
 ## Important Note & Contributing
 
